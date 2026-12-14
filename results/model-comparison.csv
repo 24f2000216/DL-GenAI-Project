@@ -1,0 +1,4 @@
+rank,approach,model,reported_map3,source,notes
+1,Graph neural network,AeroGNN,0.75311,docs/report.pdf,Best reported public leaderboard score
+2,Classical machine learning,LightGBM + TF-IDF/CountVectorizer,0.75228,docs/report.pdf,Nearly tied with AeroGNN
+3,Retrieval-augmented generation,RAG (FAISS + cross-encoder + zero-shot),0.74688,docs/report.pdf,Strong retrieval but slightly lower leaderboard score

@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it using the metadata below."
+title: "Smart MCQ Solver: Classical ML, AeroGNN, and RAG for Multiple-Choice Question Answering"
+abstract: >-
+  A study of five-way multiple-choice question answering on the Smart MCQ Solver
+  Challenge dataset. The project compares a LightGBM pipeline with text-statistics,
+  TF-IDF, and CountVectorizer features; AeroGNN, a word-level graph neural network
+  with edge and hop attention; and a retrieval-augmented generation pipeline using
+  SentenceTransformer embeddings, FAISS retrieval, cross-encoder re-ranking, and
+  zero-shot classification. The final notebook combines a similarity baseline,
+  LightGBM probabilities, and AeroGNN rankings through a rank-fusion step.
+authors:
+  - family-names: Singh
+    given-names: Gursharan
+version: 1.0.0
+date-released: 2026-12-14
+license: MIT
+keywords:
+  - multiple-choice question answering
+  - retrieval-augmented generation
+  - graph neural networks
+  - LightGBM
+  - MAP@3
+  - natural language processing
+type: software

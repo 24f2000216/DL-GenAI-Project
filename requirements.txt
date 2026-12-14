@@ -1,0 +1,40 @@
+# Core data and classical ML
+numpy>=1.26
+pandas>=2.2
+scikit-learn>=1.5
+lightgbm>=4.3
+
+# Visualization
+matplotlib>=3.8
+seaborn>=0.13
+
+# Deep learning
+torch>=2.3
+
+# Transformers, datasets, and retrieval
+transformers>=4.40
+datasets>=2.20
+sentence-transformers>=3.0
+sentencepiece>=0.2
+faiss-cpu>=1.8
+
+# NLP preprocessing
+spacy>=3.7
+
+# Optional experiment tracking and parameter-efficient fine-tuning
+wandb>=0.17
+peft>=0.11
+accelerate>=0.30
+
+# Notebook runtime
+jupyterlab>=4.0
+ipykernel>=6.29
+
+# After installing, download the spaCy model used by the notebooks:
+#   python -m spacy download en_core_web_sm
+#
+# Notes:
+# - The notebooks were executed on Kaggle with Python 3.12.
+# - `kaggle_secrets` is provided by the Kaggle image and is not a PyPI package.
+# - `faiss-cpu` is easiest to install on Linux/Kaggle; other platforms may need
+#   a platform-specific FAISS build.

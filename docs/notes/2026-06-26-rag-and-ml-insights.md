@@ -1,4 +1,8 @@
-# Why Ml Model Get Higher Score than the ANN
+# RAG and ML insight notes (2026-06-26)
+
+> Raw research notes preserved from the original `track/26-jun/report.md`. The wording and spelling are intentionally left as written; the cleaned-up conclusions are summarised in [`../experiments.md`](../experiments.md) and [`../results.md`](../results.md).
+
+## Why ML model gets a higher score than the ANN
 The provided question options pair the correct options length is the largest or above the average length among other options, which give us the idea that the longer the option is the higher the chance of it being correct also the option B , C holdes the majorities part of being the correct option where if the model dosen't sure about , it is going to output B , C. now out of all the which also have the ml model score higher is the evaluation method map@3 which suggest that even if the model is not truely able to predict the correct option it will get partially marks which boost the molde performance means out of 3 chance one can be the longest option other can be B , C and last one can be the least expected but still if it is the true label we will get partially marks
 
 # RAG BASED Model
